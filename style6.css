@@ -1,0 +1,323 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#fad0c4);
+
+    overflow:auto;
+
+}
+
+
+
+.container{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding-top:50px;
+
+    padding-bottom:50px;
+
+    min-height:100vh;
+
+}
+
+
+
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:white;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* Gift Box */
+
+.gift{
+
+    width:200px;
+
+    height:180px;
+
+    margin:20px auto 40px;
+
+    background:#ff4f81;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    font-size:90px;
+
+    cursor:pointer;
+
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+
+    transition:.5s;
+
+}
+
+
+.gift p{
+
+    font-size:18px;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+
+
+.gift:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* Message Box */
+
+.message{
+
+    background:white;
+
+    width:80%;
+
+    max-width:600px;
+
+    margin:20px auto;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:1s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+}
+
+
+
+.message.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+.message h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:45px;
+
+    color:#ff4f81;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.message p{
+
+    color:#555;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+
+
+.message h3{
+
+    margin-top:20px;
+
+    color:#ff4f81;
+
+}
+
+
+
+/* Continue Button */
+
+button{
+
+    display:block;
+
+    margin:40px auto;
+
+    padding:15px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#ff4f81;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+    transition:0.3s;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+    background:#ff4f81;
+
+    color:white;
+
+}
+
+
+
+/* Floating Hearts */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-20px;
+
+    animation:float 8s linear infinite;
+
+    pointer-events:none;
+
+}
+
+
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+    h1{
+
+        font-size:45px;
+
+    }
+
+
+    .gift{
+
+        width:160px;
+
+        height:150px;
+
+        font-size:70px;
+
+    }
+
+
+    .message{
+
+        width:90%;
+
+        padding:20px;
+
+    }
+
+
+    .message h2{
+
+        font-size:35px;
+
+    }
+
+
+    .message p{
+
+        font-size:16px;
+
+    }
+
+
+    button{
+
+        font-size:18px;
+
+        padding:12px 35px;
+
+    }
+
+}

@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0ff);
+
+    overflow:auto;
+
+}
+
+
+
+.container{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding-top:60px;
+
+    min-height:100vh;
+
+    padding-bottom:50px;
+
+}
+
+
+
+h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:white;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* Envelope */
+
+.envelope{
+
+    width:350px;
+
+    height:250px;
+
+    margin:0 auto 120px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    perspective:1000px;
+
+}
+
+
+
+/* Front of envelope */
+
+.front{
+
+    width:100%;
+
+    height:100%;
+
+    background:#ff6f91;
+
+    border-radius:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:80px;
+
+    color:white;
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+
+    transition:.8s;
+
+}
+
+
+
+.front p{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+
+
+/* Letter */
+
+.letter{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    width:310px;
+
+    min-height:260px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:.8s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+
+
+.letter h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:35px;
+
+    color:#ff4f81;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.letter p{
+
+    color:#555;
+
+    line-height:1.6;
+
+}
+
+
+
+/* Open envelope animation */
+
+.envelope.open .front{
+
+    transform:rotateX(180deg);
+
+    opacity:0;
+
+}
+
+
+
+.envelope.open .letter{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+/* Continue Button */
+
+button{
+
+    display:block;
+
+    margin:30px auto;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:white;
+
+    color:#ff4f81;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+
+/* Floating Hearts */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-20px;
+
+    animation:float 8s linear infinite;
+
+    pointer-events:none;
+
+}
+
+
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:translateY(-120vh);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+    h1{
+
+        font-size:45px;
+
+    }
+
+
+    .envelope{
+
+        width:280px;
+
+        height:200px;
+
+        margin-bottom:120px;
+
+    }
+
+
+    .letter{
+
+        width:240px;
+
+        left:20px;
+
+    }
+
+
+    .letter h2{
+
+        font-size:30px;
+
+    }
+
+}
